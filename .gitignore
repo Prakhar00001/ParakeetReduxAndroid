@@ -1,0 +1,39 @@
+# Gradle & Android build artifacts
+*.apk
+*.aab
+*.ap_
+*.dex
+.gradle/
+build/
+app/build/
+captures/
+local.properties
+
+# NDK / CMake
+.cxx/
+app/.cxx/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Keystores & secrets
+*.jks
+*.keystore
+keystore.properties
+*.pem
+
+# Downloaded model weights & temporary archives
+*.tflite
+*.aar
+*.zip
+hf_litert_*.json
+redux_asr_runner_b.cc
+build_android.sh
+tdt_text.py
+tokenizer.json
+
+# OS
+.DS_Store
+Thumbs.db
